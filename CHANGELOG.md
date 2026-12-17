@@ -4,6 +4,13 @@
 
 # Changelog
 
+### [Versão 1.1.1](https://github.com/oititec/certiface-doc-versions-beta/releases/tag/1.1.1)
+
+Data: 17/12/2026
+
+### Changed
+- Repackage de implementações internas nas regras do ProGuard
+
 ### [Versão 1.1.0](https://github.com/oititec/certiface-doc-versions-beta/releases/tag/1.1.0)
 
 Data: 18/11/2026
