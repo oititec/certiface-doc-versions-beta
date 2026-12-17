@@ -1,0 +1,194 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.certiface.doc",
+    "module": "network",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "br.com.certiface.doc",
+          "module": "core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "br.com.certiface.doc",
+          "module": "domain",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "network-1.1.1.aar",
+          "url": "network-1.1.1.aar",
+          "size": 29490,
+          "sha512": "529e5a31acd1c639230e0a59604c74894dc778a699db22d53c94f31ca16390fbdcf666e903040056064c1be1fbe3e3116593f80ba6256fc27ce84d86b4feb2e3",
+          "sha256": "cbf80e2725b6fc71faa53324f8ce992eabe962648943acfa2fdff43b28f50e5d",
+          "sha1": "b4000bd781c01785a0dc2d412300695bd4721f0b",
+          "md5": "7251fd055ce48d94fc61358b9e4ec0cf"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.57.2"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "br.com.certiface.doc",
+          "module": "core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "br.com.certiface.doc",
+          "module": "domain",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "network-1.1.1.aar",
+          "url": "network-1.1.1.aar",
+          "size": 29490,
+          "sha512": "529e5a31acd1c639230e0a59604c74894dc778a699db22d53c94f31ca16390fbdcf666e903040056064c1be1fbe3e3116593f80ba6256fc27ce84d86b4feb2e3",
+          "sha256": "cbf80e2725b6fc71faa53324f8ce992eabe962648943acfa2fdff43b28f50e5d",
+          "sha1": "b4000bd781c01785a0dc2d412300695bd4721f0b",
+          "md5": "7251fd055ce48d94fc61358b9e4ec0cf"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "network-1.1.1-sources.jar",
+          "url": "network-1.1.1-sources.jar",
+          "size": 14772,
+          "sha512": "5ca3974229e4eac857d83005af77762f4ddbfce25248b89cccc4882e6993884beb4faecea7f57dfafa89fa300358dccf772b46e9a1e7aeeb3395f063255128a1",
+          "sha256": "6cd4dd035d18b48920f8fcf916b856e51fa73b5cb7345ff9ac6f56018fc4393f",
+          "sha1": "5a67076a2e383013d97d1bc3da246e42ed9ac48f",
+          "md5": "2081ad0a33d104e82ad238db05490d8a"
+        }
+      ]
+    }
+  ]
+}
