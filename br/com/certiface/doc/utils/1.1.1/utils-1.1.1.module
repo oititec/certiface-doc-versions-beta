@@ -1,0 +1,166 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.certiface.doc",
+    "module": "utils",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "br.com.certiface.doc",
+          "module": "core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "utils-1.1.1.aar",
+          "url": "utils-1.1.1.aar",
+          "size": 78711,
+          "sha512": "bee62c0e8648eec99cbb5e85e3fce4b4fe828d8bee54eae7393be5aeaca450084b0358ec365d45cb604aec26cff9292f2e38819b1dfc92fd91ddb0de7f11f442",
+          "sha256": "90743970361e8960693d757b551ef1892df559ff5d756e0e730c9e632b36e22f",
+          "sha1": "c5bb2fb75b673f0f5aa46b4106ef8a1a70142cd6",
+          "md5": "78549964d374ab63ffad9202c6d7e773"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.57.2"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.2"
+          }
+        },
+        {
+          "group": "androidx.datastore",
+          "module": "datastore-preferences",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.datastore",
+          "module": "datastore-core",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-location",
+          "version": {
+            "requires": "21.0.1"
+          }
+        },
+        {
+          "group": "br.com.certiface.doc",
+          "module": "core",
+          "version": {
+            "requires": "1.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "utils-1.1.1.aar",
+          "url": "utils-1.1.1.aar",
+          "size": 78711,
+          "sha512": "bee62c0e8648eec99cbb5e85e3fce4b4fe828d8bee54eae7393be5aeaca450084b0358ec365d45cb604aec26cff9292f2e38819b1dfc92fd91ddb0de7f11f442",
+          "sha256": "90743970361e8960693d757b551ef1892df559ff5d756e0e730c9e632b36e22f",
+          "sha1": "c5bb2fb75b673f0f5aa46b4106ef8a1a70142cd6",
+          "md5": "78549964d374ab63ffad9202c6d7e773"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "utils-1.1.1-sources.jar",
+          "url": "utils-1.1.1-sources.jar",
+          "size": 28757,
+          "sha512": "654d277d356b314428056fadcce2d70cc5abd8100d972d04746680911a44726371dfafa2940cf68fd0dfb2b71bcb423cfbb97359916bb5f4754ffbc411bc84d3",
+          "sha256": "b11c32dbcd89fe93afb3b65c96780477499f0f5f3b8206027dd56c41f49b7395",
+          "sha1": "00fb045b7584c6cf1736b4a1dd42670bf0c82cdd",
+          "md5": "022b855c961b5c614d216596fa2b0396"
+        }
+      ]
+    }
+  ]
+}
